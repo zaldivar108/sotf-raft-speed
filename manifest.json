@@ -1,0 +1,10 @@
+{
+  "id": "RaftSpeed",
+  "name": "Raft Speed",
+  "author": "zaldivar108",
+  "version": "1.0.0",
+  "description": "Makes rafts and houseboats sail faster. Single player or host only: it does nothing when you join someone else's game.",
+  "loaderVersion": "0.8.6",
+  "platform": "Client",
+  "type": "Mod"
+}
